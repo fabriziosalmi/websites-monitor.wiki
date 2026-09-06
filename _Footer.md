@@ -1,0 +1,1 @@
+Website Monitor · [README](https://github.com/fabriziosalmi/websites-monitor#readme) · [Issues](https://github.com/fabriziosalmi/websites-monitor/issues) · MIT · A check that errored is not a check that passed
